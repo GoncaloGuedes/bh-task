@@ -1,0 +1,17 @@
+{
+  "AT": ["austria", "österreich", "osterreich"],
+  "BE": ["belgium", "belgique", "belgië", "belgie", "belgien"],
+  "CZ": ["czech republic", "czechia", "česko", "cesko", "ceska republika", "česká republika"],
+  "DE": ["germany", "deutschland", "allemagne"],
+  "EE": ["estonia", "eesti"],
+  "FR": ["france"],
+  "IT": ["italy", "italia"],
+  "LU": ["luxembourg", "luxemburg", "lëtzebuerg", "letzebuerg"],
+  "NL": ["netherlands", "nederland", "holland", "pays-bas", "pays bas"],
+  "PL": ["poland", "polska"],
+  "PT": ["portugal"],
+  "RO": ["romania", "românia", "rumanien"],
+  "SE": ["sweden", "sverige"],
+  "SI": ["slovenia", "slovenija"],
+  "SK": ["slovakia", "slovensko"]
+}
